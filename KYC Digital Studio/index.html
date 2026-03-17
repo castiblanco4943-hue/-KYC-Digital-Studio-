@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KYC Digital Studio — Desarrollo web, aplicaciones móviles, automatizaciones y soluciones tecnológicas en Bogotá, Colombia." />
+  <title>KYC Digital Studio — Desarrollo y Automatizaciones</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <!-- ============================================
+       NAVBAR
+  ============================================ -->
+  <nav class="navbar">
+    <a href="#inicio" class="nav-logo">
+      <!-- Reemplaza el src con la ruta real de tu logo -->
+      <img src="logo.png" alt="KYC Digital Studio logo" onerror="this.style.display='none'" />
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">KYC</span>
+        <span class="nav-logo-sub">Digital Studio</span>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#portafolio">Portafolio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+    <a href="#contacto" class="nav-cta">Hablemos →</a>
+
+    <button class="hamburger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu">
+    <a href="#servicios">Servicios</a>
+    <a href="#portafolio">Portafolio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#contacto" class="nav-cta">Hablemos →</a>
+  </div>
+
+
+  <!-- ============================================
+       HERO
+  ============================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero-grid"></div>
+    <div class="hero-glow-gold"></div>
+    <div class="hero-glow-red"></div>
+
+    <!-- Floating code decorations -->
+    <div class="code-float cf1">
+      function deploy(project) {<br>
+      &nbsp;&nbsp;return pipeline<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;.build()<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;.test()<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;.ship(); // ✓<br>
+      }
+    </div>
+    <div class="code-float cf2">
+      import { automate } from 'kyc';<br>
+      const flow = automate({<br>
+      &nbsp;&nbsp;trigger: 'on_lead',<br>
+      &nbsp;&nbsp;actions: [crm, email]<br>
+      });<br>
+      flow.start(); // running
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <div class="badge-dot"></div>
+          <span>Desarrollo · Automatización · Tecnología</span>
+        </div>
+
+        <h1>
+          Soluciones digitales que<br>
+          <span class="hl-gold">impulsan</span> tu
+          <span class="hl-red">negocio</span>
+        </h1>
+
+        <p class="hero-desc">
+          Diseñamos y desarrollamos páginas web, aplicaciones y sistemas de
+          automatización para empresas que quieren crecer con tecnología de
+          alto impacto.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#servicios" class="btn-gold">
+            Ver servicios
+            <svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke:var(--bg);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#portafolio" class="btn-outline">
+            Ver portafolio
+          </a>
+        </div>
+
+        <div class="status-pill">
+          <div class="sp-dot"></div>
+          <span class="sp-txt">Disponible para nuevos proyectos</span>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-icon gold">
+            <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <div>
+            <div class="stat-num">50+</div>
+            <div class="stat-lbl">Proyectos entregados</div>
+          </div>
+          <div class="stat-bar"><div class="stat-fill gold" style="width:83%"></div></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon gold">
+            <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+          </div>
+          <div>
+            <div class="stat-num">98%</div>
+            <div class="stat-lbl">Satisfacción del cliente</div>
+          </div>
+          <div class="stat-bar"><div class="stat-fill gold" style="width:98%"></div></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon red">
+            <svg viewBox="0 0 24 24"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <div>
+            <div class="stat-num">3×</div>
+            <div class="stat-lbl">Eficiencia con automatizaciones</div>
+          </div>
+          <div class="stat-bar"><div class="stat-fill red" style="width:70%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       TICKER
+  ============================================ -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span class="ticker-item">Desarrollo Web<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Apps Móviles<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Automatizaciones<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Integraciones API<span class="ticker-sep"></span></span>
+      <span class="ticker-item">E-commerce<span class="ticker-sep"></span></span>
+      <span class="ticker-item">React · Next.js · Node.js<span class="ticker-sep"></span></span>
+      <span class="ticker-item">n8n · Make · Zapier<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Consultoría Tech<span class="ticker-sep"></span></span>
+      <!-- Duplicate for seamless loop -->
+      <span class="ticker-item">Desarrollo Web<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Apps Móviles<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Automatizaciones<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Integraciones API<span class="ticker-sep"></span></span>
+      <span class="ticker-item">E-commerce<span class="ticker-sep"></span></span>
+      <span class="ticker-item">React · Next.js · Node.js<span class="ticker-sep"></span></span>
+      <span class="ticker-item">n8n · Make · Zapier<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Consultoría Tech<span class="ticker-sep"></span></span>
+    </div>
+  </div>
+
+
+  <!-- ============================================
+       SERVICIOS
+  ============================================ -->
+  <section class="services" id="servicios">
+    <div class="services-bg-deco">
+      import { web, mobile,<br>
+      &nbsp;&nbsp;automation, api,<br>
+      &nbsp;&nbsp;ecommerce, consulting<br>
+      } from '@kyc/services';<br><br>
+      export default KYC;
+    </div>
+
+    <div class="section-inner">
+      <div class="services-header">
+        <div class="s-label">Servicios</div>
+        <h2 class="s-title">Todo lo que tu empresa<br>necesita en <span class="hl">tecnología</span></h2>
+        <div class="gold-divider"></div>
+        <p class="s-sub">Soluciones completas desde el diseño hasta la implementación y soporte continuo.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- 01 -->
+        <div class="svc-card">
+          <div class="svc-num">// 01</div>
+          <div class="svc-icon gold-icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3>Desarrollo Web</h3>
+          <p>Sitios corporativos, landing pages y plataformas con diseño profesional, rápidos y optimizados para SEO.</p>
+          <div class="svc-tags">
+            <span class="tag">React</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">WordPress</span>
+            <span class="tag">SEO</span>
+          </div>
+        </div>
+
+        <!-- 02 -->
+        <div class="svc-card">
+          <div class="svc-num">// 02</div>
+          <div class="svc-icon red-icon">
+            <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </div>
+          <h3>Aplicaciones Móviles</h3>
+          <p>Apps a medida para iOS, Android y web con interfaces intuitivas y arquitectura escalable.</p>
+          <div class="svc-tags">
+            <span class="tag">React Native</span>
+            <span class="tag">Flutter</span>
+            <span class="tag">Node.js</span>
+          </div>
+        </div>
+
+        <!-- 03 -->
+        <div class="svc-card">
+          <div class="svc-num">// 03</div>
+          <div class="svc-icon gold-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          </div>
+          <h3>Automatizaciones</h3>
+          <p>Flujos automáticos que eliminan tareas repetitivas y aumentan la productividad de tu equipo.</p>
+          <div class="svc-tags">
+            <span class="tag">n8n</span>
+            <span class="tag">Make</span>
+            <span class="tag">Zapier</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+
+        <!-- 04 -->
+        <div class="svc-card">
+          <div class="svc-num">// 04</div>
+          <div class="svc-icon red-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M2 12h4M18 12h4M12 2v4M12 18v4"/></svg>
+          </div>
+          <h3>Integraciones y APIs</h3>
+          <p>Conectamos tus herramientas y sistemas existentes para que trabajen juntos sin fricción.</p>
+          <div class="svc-tags">
+            <span class="tag">REST</span>
+            <span class="tag">GraphQL</span>
+            <span class="tag">CRM</span>
+            <span class="tag">ERP</span>
+          </div>
+        </div>
+
+        <!-- 05 -->
+        <div class="svc-card">
+          <div class="svc-num">// 05</div>
+          <div class="svc-icon gold-icon">
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 01-8 0"/></svg>
+          </div>
+          <h3>E-commerce</h3>
+          <p>Tiendas online con pasarelas de pago, gestión de inventario y experiencia de compra optimizada.</p>
+          <div class="svc-tags">
+            <span class="tag">Shopify</span>
+            <span class="tag">WooCommerce</span>
+            <span class="tag">Custom</span>
+          </div>
+        </div>
+
+        <!-- 06 -->
+        <div class="svc-card">
+          <div class="svc-num">// 06</div>
+          <div class="svc-icon red-icon">
+            <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Consultoría Tecnológica</h3>
+          <p>Diseñamos la estrategia digital más adecuada para alcanzar tus objetivos con tecnología.</p>
+          <div class="svc-tags">
+            <span class="tag">Arquitectura</span>
+            <span class="tag">Estrategia</span>
+            <span class="tag">Auditoría</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       PORTAFOLIO
+  ============================================ -->
+  <section class="portfolio" id="portafolio">
+    <div class="portfolio-deco">
+      404: boring_projects not found<br>
+      200: awesome_results delivered<br>
+      201: client_satisfied created<br>
+      301: limits → redirected to none
+    </div>
+
+    <div class="section-inner">
+      <div class="portfolio-header">
+        <div>
+          <div class="s-label">Portafolio</div>
+          <h2 class="s-title">Proyectos <span class="hl">destacados</span></h2>
+          <div class="gold-divider"></div>
+        </div>
+        <a href="#contacto" class="btn-gold" style="align-self:flex-end;">Ver todos →</a>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Proyecto 1 -->
+        <div class="proj-card">
+          <div class="proj-thumb t1">
+            <div class="proj-code-bg">
+              const portal = await build({<br>
+              auth: true,<br>
+              roles: ['admin','user'],<br>
+              reports: 'realtime',<br>
+              db: 'postgres'});<br>
+              // ✓ compiled successfully
+            </div>
+            <span class="proj-badge gold">portal.corp</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-type">Desarrollo Web</div>
+            <h3>Sistema de gestión empresarial</h3>
+            <p>Plataforma con panel admin, gestión de usuarios y reportes en tiempo real para empresa logística.</p>
+          </div>
+        </div>
+
+        <!-- Proyecto 2 -->
+        <div class="proj-card">
+          <div class="proj-thumb t2">
+            <div class="proj-code-bg">
+              trigger: new_lead<br>
+              → update_crm()<br>
+              → send_email()<br>
+              → notify_slack()<br>
+              // ✓ 0 errors, 0 warnings
+            </div>
+            <span class="proj-badge gold">autoflow.js</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-type">Automatización</div>
+            <h3>Pipeline de ventas automatizado</h3>
+            <p>Seguimiento de leads y actualización de CRM automáticos para empresa de servicios.</p>
+          </div>
+        </div>
+
+        <!-- Proyecto 3 -->
+        <div class="proj-card">
+          <div class="proj-thumb t3">
+            <div class="proj-code-bg">
+              GET  /api/orders  → 200<br>
+              POST /api/route   → 201<br>
+              PATCH /api/status → 200<br>
+              // ✓ all tests passing
+            </div>
+            <span class="proj-badge red">delivery.app</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-type">App Móvil</div>
+            <h3>Aplicación de delivery interno</h3>
+            <p>App multiplataforma para pedidos y rutas integrada al sistema de inventario existente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       NOSOTROS
+  ============================================ -->
+  <section class="about" id="nosotros">
+    <div class="about-deco">
+      while (client.hasGoals()) {<br>
+      &nbsp;&nbsp;const solution =<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;kyc.build(client.needs);<br>
+      &nbsp;&nbsp;client.grow(solution);<br>
+      }<br>
+      // loop never ends :)
+    </div>
+
+    <div class="section-inner">
+      <div class="about-inner">
+        <div class="about-text">
+          <div class="s-label">Sobre nosotros</div>
+          <h2 class="s-title">Tecnología con<br><span class="hl">propósito</span> y experiencia</h2>
+          <div class="gold-divider"></div>
+          <p class="about-desc">
+            En KYC Digital Studio somos un equipo apasionado por crear soluciones
+            tecnológicas que generan impacto real en los negocios. Combinamos
+            experiencia técnica con comprensión profunda de los retos empresariales
+            para entregar resultados que importan.
+          </p>
+          <ul class="about-list">
+            <li>
+              <span class="check-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+              Desarrollo a medida, adaptado a los objetivos de cada cliente
+            </li>
+            <li>
+              <span class="check-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+              Comunicación transparente y entregas puntuales
+            </li>
+            <li>
+              <span class="check-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+              Soporte continuo post-lanzamiento incluido
+            </li>
+            <li>
+              <span class="check-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+              Tecnologías modernas y código de alta calidad
+            </li>
+          </ul>
+        </div>
+
+        <div class="about-visual">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <div class="tdot" style="background:#FF5F57"></div>
+              <div class="tdot" style="background:#FFBD2E"></div>
+              <div class="tdot" style="background:#28CA41"></div>
+              <span class="terminal-filename">skills.config.js</span>
+            </div>
+            <div class="terminal-body">
+              <div class="skill-row">
+                <div class="skill-top">
+                  <span class="skill-name">// Frontend</span>
+                  <span class="skill-pct">95%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill" style="width:95%"></div></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-top">
+                  <span class="skill-name">// Backend / APIs</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill" style="width:90%"></div></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-top">
+                  <span class="skill-name">// Automatizaciones</span>
+                  <span class="skill-pct">92%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill" style="width:92%"></div></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-top">
+                  <span class="skill-name">// Apps móviles</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill" style="width:85%"></div></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-top">
+                  <span class="skill-name">// Integraciones</span>
+                  <span class="skill-pct">88%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill" style="width:88%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       CONTACTO
+  ============================================ -->
+  <section class="contact" id="contacto">
+    <div class="contact-deco">
+      // Iniciar proyecto<br>
+      const proyecto = new KYC();<br>
+      proyecto.describir(tuIdea);<br>
+      proyecto.presupuesto = 'a_medida';<br>
+      await proyecto.enviar();<br>
+      // Respuesta en &lt; 24h ✓
+    </div>
+
+    <div class="section-inner">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <div class="s-label">Contacto</div>
+          <h2 class="s-title">¿Tienes un proyecto<br>en <span class="hl">mente</span>?</h2>
+          <div class="gold-divider"></div>
+          <p class="s-sub">Cuéntanos tu idea y te respondemos en menos de 24 horas con una propuesta personalizada.</p>
+
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Gmail</div>
+              <div class="ci-value">digitalstudiokyc@gmail.com
+</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92v2z"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">WhatsApp</div>
+              <div class="ci-value">+57 322 856 5186</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Ubicación</div>
+              <div class="ci-value">sogamoso, Colombia</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Nombre *</label>
+              <input type="text" id="name" placeholder="Tu nombre" required />
+            </div>
+            <div class="field">
+              <label for="company">Empresa</label>
+              <input type="text" id="company" placeholder="Tu empresa" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" placeholder="correo@empresa.com" required />
+          </div>
+
+          <div class="field">
+            <label for="service">Servicio de interés</label>
+            <select id="service">
+              <option value="">Selecciona un servicio...</option>
+              <option>Desarrollo Web</option>
+              <option>Aplicación Móvil</option>
+              <option>Automatización</option>
+              <option>Integración / API</option>
+              <option>E-commerce</option>
+              <option>Consultoría Tecnológica</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Cuéntanos tu proyecto *</label>
+            <textarea id="message" placeholder="Describe brevemente qué necesitas..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            Enviar mensaje
+            <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       FOOTER
+  ============================================ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="logo.png" alt="KYC Digital Studio" onerror="this.style.display='none'" />
+        <div>
+          <div class="footer-logo-name">KYC</div>
+          <div class="footer-logo-sub">Digital Studio</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+
+    <p class="footer-copy">© 2026 KYC Digital Studio — Todos los derechos reservados</p>
+  </footer>
+
+  <script src="scrips.js"></script>
+</body>
+</html>
